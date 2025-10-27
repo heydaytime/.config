@@ -1,0 +1,97 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  min-height: 0;
+}
+
+/* --- Base Bar --- */
+window#waybar {
+  background: rgba(20, 20, 25, 0.85);
+  color: #cdd6f4;
+  border-radius: 14px;
+  margin: 8px 12px;
+  padding: 6px 10px;
+}
+
+/* --- Workspaces --- */
+#workspaces {
+  background: rgba(30, 30, 35, 0.6);
+  border-radius: 12px;
+  padding: 0 6px;
+}
+
+#workspaces button {
+  color: #a6adc8;
+  border-radius: 8px;
+  padding: 3px 8px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+  color: #89b4fa;
+  background: rgba(100, 100, 150, 0.25);
+}
+
+#workspaces button:hover {
+  color: #cba6f7;
+  background: rgba(100, 100, 150, 0.2);
+}
+
+/* --- Active Window --- */
+#hyprland-window {
+  color: #f5e0dc;
+  padding-left: 10px;
+}
+
+/* --- Clock --- */
+#clock {
+  color: #f9e2af;
+  background: rgba(40, 40, 45, 0.4);
+  border-radius: 10px;
+  padding: 0 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* --- Volume (pulseaudio) --- */
+#pulseaudio {
+  background: rgba(40, 40, 45, 0.4);
+  color: #a6e3a1;
+  border-radius: 10px;
+  padding: 0 10px;
+  margin-right: 18px; /* keep away from power button */
+  min-width: 90px;
+  transition: background 0.2s ease;
+}
+
+#pulseaudio:hover {
+  background: rgba(60, 100, 60, 0.3);
+}
+
+#pulseaudio label {
+  font-weight: 500;
+}
+/* --- Power Button --- */
+#custom-power {
+  color: #f38ba8;
+  background: rgba(40, 40, 45, 0.5);
+  border-radius: 12px;
+  padding: 0 12px;
+  transition: all 0.2s ease;
+}
+
+#custom-power:hover {
+  background: rgba(243, 139, 168, 0.3);
+  color: #ffccd5;
+}
+
+/* --- Rounded edges for outermost modules --- */
+#workspaces:first-child {
+  border-top-left-radius: 14px;
+  border-bottom-left-radius: 14px;
+}
+
+#custom-power:last-child {
+  border-top-right-radius: 14px;
+  border-bottom-right-radius: 14px;
+}
