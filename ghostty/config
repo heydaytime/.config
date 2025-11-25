@@ -50,3 +50,9 @@
 
 theme = IBM 5153 CGA (Black)
 font-size = 24
+
+# Make Alt/Option + C do absolutely nothing
+keybind = alt+c=ignore
+
+# Optional: same for Alt/Option + X if that’s annoying too
+keybind = alt+x=ignore
